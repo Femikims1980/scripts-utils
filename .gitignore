@@ -1,4 +1,4 @@
-# Python
+# ── Python ───────────────────────────────────────────────
 __pycache__/
 *.py[cod]
 *.pyo
@@ -7,19 +7,36 @@ __pycache__/
 env/
 venv/
 
-# Logs
-*.log
-logs/
+# ── R ────────────────────────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Renviron
+renv/library/
+renv/local/
+renv/lock/
+renv/.cache/
 
-# Secrets / config with credentials
-*.env
+# ── SQL / PostgreSQL ─────────────────────────────────────
+database.ini
+.pgpass
+*.dump
+*.sql.gz
+*.backup
+config/db.*
 config/secrets.*
 .secrets
 
-# IDE
+# ── Logs ─────────────────────────────────────────────────
+*.log
+logs/
+
+# ── IDE ──────────────────────────────────────────────────
 .vscode/
 .idea/
 
-# OS
+# ── OS ───────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
+desktop.ini
